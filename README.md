@@ -11,3 +11,4 @@ name is a JS-injection payload; the workflow runs and the injected
 webhook.site listener.
 
 This repo will be deleted after triage.
+PoC v2 commit on fixed payload branch.
